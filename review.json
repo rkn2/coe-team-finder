@@ -102,13 +102,6 @@
   "candidates": []
  },
  {
-  "uid": "smb201",
-  "name": "Steven Bloser",
-  "department": "Larson Transportation Institute",
-  "issue": "research filled from OpenAlex by name; check it is the right person",
-  "openalex": "https://openalex.org/A5003370658"
- },
- {
   "uid": "nab141",
   "name": "Nathaniel Bohna",
   "department": "School of Engineering Design and Innovation",
@@ -266,13 +259,6 @@
   "candidates": []
  },
  {
-  "uid": "slc5822",
-  "name": "Stephanie Cutler",
-  "department": "The Leonhard Center",
-  "issue": "research filled from OpenAlex by name; check it is the right person",
-  "openalex": "https://openalex.org/A5004049647"
- },
- {
   "uid": "tpd10",
   "name": "Tyler Dare",
   "department": "Acoustics",
@@ -334,13 +320,6 @@
   "department": "Acoustics",
   "issue": "research filled from OpenAlex by name; check it is the right person",
   "openalex": "https://openalex.org/A5108444890"
- },
- {
-  "uid": "jag671",
-  "name": "Jeffrey Geuther",
-  "department": "Radiation Science & Engineering Center",
-  "issue": "research filled from OpenAlex by name; check it is the right person",
-  "openalex": "https://openalex.org/A5111868742"
  },
  {
   "uid": "spg5994",
@@ -489,13 +468,6 @@
   "department": "Agricultural and Biological Engineering",
   "issue": "research filled from OpenAlex by name; check it is the right person",
   "openalex": "https://openalex.org/A5102792331"
- },
- {
-  "uid": "xuh15",
-  "name": "Xuemei Huang",
-  "department": "College of Medicine",
-  "issue": "research filled from OpenAlex by name; check it is the right person",
-  "openalex": "https://openalex.org/A5110938740"
  },
  {
   "uid": "trh5719",
@@ -748,16 +720,6 @@
   "openalex": "https://openalex.org/A5045854235"
  },
  {
-  "uid": "ahm5321",
-  "name": "Anne Menefee",
-  "department": "Civil and Environmental Engineering",
-  "issue": "no research areas, no publications, no unique OpenAlex match",
-  "candidates": [
-   "https://openalex.org/A5013848603",
-   "https://openalex.org/A5163040772"
-  ]
- },
- {
   "uid": "rjm150",
   "name": "Richard Meyer, Jr.",
   "department": "Acoustics",
@@ -835,13 +797,6 @@
   "department": "College of Earth and Mineral Sciences",
   "issue": "research filled from OpenAlex by name; check it is the right person",
   "openalex": "https://openalex.org/A5037670779"
- },
- {
-  "uid": "tap103",
-  "name": "Todd Palmer",
-  "department": "Engineering Science and Mechanics",
-  "issue": "research filled from OpenAlex by name; check it is the right person",
-  "openalex": "https://openalex.org/A5068137068"
  },
  {
   "uid": "fpp5057",
@@ -1012,13 +967,6 @@
   "department": "College of Earth and Mineral Sciences",
   "issue": "research filled from OpenAlex by name; check it is the right person",
   "openalex": "https://openalex.org/A5029869679"
- },
- {
-  "uid": "mxs7381",
-  "name": "Mingyu Shin",
-  "department": "Chemical Engineering",
-  "issue": "no research areas, no publications, no unique OpenAlex match",
-  "candidates": []
  },
  {
   "uid": "jxs46",

@@ -1,5 +1,5 @@
 {
- "built": "2026-11-24",
+ "built": "2026-11-30",
  "source": "Penn State College of Engineering Faculty & Staff Directory profiles, Libraries Researcher Metadata Database publications, with OpenAlex for gaps",
  "count": 586,
  "people": [
@@ -222,36 +222,48 @@
    "website": "",
    "recent_papers": [
     {
-     "year": 2019,
-     "title": "Tutorial: Writing Reports in Engineering and Science"
+     "year": 2024,
+     "title": "Teaching Undergraduate Engineers to Write: Standalone Course in English versus Embedded Course in Engineering"
     },
     {
-     "year": 2019,
-     "title": "Tutorial: Job Email and Cover Letter"
+     "year": 2023,
+     "title": "The craft of scientific films: How to make videos of your laboratory, research, or technical projects"
     },
     {
-     "year": 2016,
-     "title": "Slide structure can influence the presenter's understanding of the presentation's content"
+     "year": 2023,
+     "title": "The Craft of Scientific Film"
     },
     {
-     "year": 2013,
-     "title": "How the design of presentation slides affects audience comprehension: A case for the assertion-evidence approach"
+     "year": 2023,
+     "title": "We still need to teach engineers to write in the era of ChatGPT"
     },
     {
-     "year": 2011,
-     "title": "PowerPoint in the psychology classroom: Lessons from multimedia research"
+     "year": 2022,
+     "title": "Engineering Communication in ASEE 2000-2020: A Historical Approach to Defining a Collective Enterprise"
     },
     {
-     "year": 2009,
-     "title": "Assertion-evidence structure of presentation slides: Acceptance and resistance"
+     "year": 2021,
+     "title": "Scaling and Sustaining of a Liberal Arts Speaking Course That Targets Engineering Students"
     }
    ],
-   "research_source": "profile",
+   "research_source": "rmd",
+   "topics": [
+    "Students",
+    "Teaching",
+    "Engineering",
+    "Communication Skill",
+    "Presentation Slides",
+    "Communication",
+    "Engineering Student",
+    "Student"
+   ],
    "coauthors": [
     "cgb9",
     "iso5023",
+    "jdm5407",
     "kat18",
     "rzr5557",
+    "ser163",
     "slc5822",
     "szl12"
    ]
@@ -1195,8 +1207,8 @@
     "Additive Manufacturing Materials and Processes",
     "High Temperature Alloys and Creep",
     "Microstructure and Mechanical Properties of Steels",
-    "Cellular and Composite Structures",
-    "Microstructure and mechanical properties"
+    "Microstructure and mechanical properties",
+    "Cellular and Composite Structures"
    ],
    "coauthors": [
     "bdv5051",
@@ -1207,6 +1219,7 @@
     "gxr2",
     "jul572",
     "rws100",
+    "tap103",
     "wjw4",
     "yxw30"
    ]
@@ -1589,34 +1602,40 @@
    "website": "",
    "recent_papers": [
     {
-     "year": 2019,
-     "title": "Improving Road Stream Crossings for Storm Resiliency and Aquatic Organism Passage: Pennsylvania Case Study"
+     "year": 2026,
+     "title": "Administrative Guidance Manual, Pennsylvnia Dirt and Gravel Road Maintenance Program"
     },
     {
-     "year": 2019,
-     "title": "Benefits and limitations of installing driving surface aggregate at two federal lands sites"
+     "year": 2024,
+     "title": "New Hire Guide for Dirt, Gravel, and Low Volume Raod Program"
     },
     {
-     "year": 2017,
-     "title": "Human-mediated dispersal via rural road maintenance can move invasive propagules"
+     "year": 2022,
+     "title": "Administrative Guidance Manual, Pennsylvnia Dirt and Gravel Road Maintenance Program"
     },
     {
-     "year": 2012,
-     "title": "Feasibility Study for Liquefied Natural Gas Utilization for Commercial Vehicles on the Pennsylvania Turnpike"
+     "year": 2022,
+     "title": "DGLVR Stream Crossing Policy"
     },
     {
-     "year": 2012,
-     "title": "Environmentally Sensitive Road Maintenance Practices for Dirt and Gravel Roads"
+     "year": 2022,
+     "title": "DGLVR Stream Crossing Technical Manual"
+    },
+    {
+     "year": 2020,
+     "title": "Technical Bulletin: Determining Bankfull in PA"
     }
    ],
-   "research_source": "openalex (name match, unchecked)",
-   "openalex": "https://openalex.org/A5003370658",
+   "research_source": "rmd",
    "topics": [
-    "Soil erosion and sediment transport",
-    "Geotechnical and construction materials studies",
-    "Hydrology and Sediment Transport Processes",
-    "Urban Stormwater Management Solutions",
-    "Asphalt Pavement Performance Evaluation"
+    "Road Maintenance",
+    "Geographic Information System",
+    "Road",
+    "Aggregate Surface",
+    "Record Keeping",
+    "Pollution",
+    "Seed",
+    "Propagules"
    ],
    "coauthors": []
   },
@@ -2061,6 +2080,7 @@
     "rzr5557",
     "shm13",
     "snb10",
+    "tap103",
     "teb217",
     "vum4"
    ]
@@ -2685,7 +2705,8 @@
     "Engineering Education and Pedagogy"
    ],
    "coauthors": [
-    "bjs5332"
+    "bjs5332",
+    "slc5822"
    ]
   },
   {
@@ -3243,35 +3264,37 @@
    "recent_papers": [
     {
      "year": 2026,
-     "title": "Graph-Augmented LLMs for Social-Media–based Clinical Trial Recruitment"
+     "title": "Graph‑Augmented LLMs for Social‑Media–based Clinical Trial Recruitment"
     },
     {
      "year": 2026,
-     "title": "Post-Training Adaptive Conformal Prediction for Incomplete Time Series"
+     "title": "TSRouter: Dynamic Modality-Model Selection for Time Series Reasoning"
     },
     {
      "year": 2026,
-     "title": "InsurAgent: A Large Language Model-Empowered Agent for Simulating Individual Behavior in Purchasing Flood Insurance"
+     "title": "EpiQAL: Benchmarking Large Language Models in Epidemiological Question Answering for Enhanced Alignment and Reasoning"
     },
     {
      "year": 2026,
-     "title": "A Large Language Model-Empowered Agent for Reliable and Robust Structural Analysis"
+     "title": "Hallucination Self-Play: Bootstrapping Reinforced Detector via Evolved Generator"
     },
     {
      "year": 2026,
-     "title": "Interpretable named entity recognition via integrating logical rule learning with deep neural networks"
+     "title": "SafeCRS: Personalized Safety Alignment for LLM-Based Conversational Recommender Systems"
     },
     {
-     "year": 2025,
-     "title": "Overcoming Pitfalls in Graph Contrastive Learning Evaluation: Toward Comprehensive Benchmarks"
+     "year": 2026,
+     "title": "Temporal Graph Prototype-conditioned Conformal Prediction for Fraud Detection"
     }
    ],
-   "research_source": "profile",
+   "research_source": "rmd",
    "coauthors": [
     "jqw5965",
+    "jul572",
     "quw6",
     "rmz5227",
     "wfy5054",
+    "yzz130",
     "zvl5551"
    ]
   },
@@ -3482,11 +3505,13 @@
     "cjl9",
     "huk29",
     "jmr31",
+    "jmr8986",
     "jul572",
     "kmr5",
     "mah37",
     "mut11",
     "mxl46",
+    "mxs7381",
     "nbl5288",
     "set1",
     "snb10",
@@ -3764,15 +3789,15 @@
     },
     {
      "year": 2026,
-     "title": "Characterization of Hypersonic Waverider Wake With Spectral Proper Orthogonal Decomposition"
-    },
-    {
-     "year": 2026,
      "title": "CFD Transition Model Calibration for Transonic, Natural-Laminar-Flow Applications"
     },
     {
      "year": 2026,
      "title": "Evaluating Generative AI-Assisted Studying in an Undergraduate Aeronautics Course"
+    },
+    {
+     "year": 2026,
+     "title": "Characterization of Hypersonic Waverider Wake With Spectral Proper Orthogonal Decomposition"
     },
     {
      "year": 2026,
@@ -3787,11 +3812,11 @@
    "topics": [
     "Airfoil",
     "Amplification Factor",
-    "Laminar Flows",
     "Laminar Turbulent Transition",
-    "Boundary Layer",
+    "Laminar Flows",
     "Mach Number",
-    "Transition Model",
+    "Boundary Layer",
+    "Rotors",
     "Computational Fluid Dynamics"
    ],
    "coauthors": [
@@ -4239,9 +4264,9 @@
    "topics": [
     "Material Dynamics and Properties",
     "Advanced Battery Materials and Technologies",
+    "Polymer crystallization and properties",
     "Vibration Control and Rheological Fluids",
-    "Epoxy Resin Curing Processes",
-    "Membrane Separation and Gas Transport"
+    "Epoxy Resin Curing Processes"
    ],
    "coauthors": []
   },
@@ -4323,8 +4348,31 @@
     "Manufacturing"
    ],
    "website": "",
-   "recent_papers": [],
-   "research_source": "profile",
+   "recent_papers": [
+    {
+     "year": 2021,
+     "title": "Factory 4.0 Toolkit for Smart Manufacturing Training"
+    },
+    {
+     "year": 2020,
+     "title": "Ranking environmental degradation trends of plastic marine debris based on physical properties and molecular structure"
+    },
+    {
+     "year": 2018,
+     "title": "CLEAN WATER Outreach Program"
+    }
+   ],
+   "research_source": "profile + rmd",
+   "topics": [
+    "Molecular Structure",
+    "Environmental Degradation",
+    "Plastics",
+    "Mechanical Force",
+    "Surface Erosion",
+    "Weathering",
+    "Degradation",
+    "Ranking"
+   ],
    "coauthors": []
   },
   {
@@ -4498,45 +4546,54 @@
    "recent_papers": [
     {
      "year": 2026,
-     "title": "A Comparative, Longitudinal Case Study of Two International Research Experiences for Students Programs"
+     "title": "Exploring Intercultural Competence for First Year Engineering Undergraduates: A Short-Term Study Abroad Program to Latin America, Chile"
     },
     {
      "year": 2026,
-     "title": "Assessing the Impact of Short-Term Study Abroad Program to Chile on First-Year Engineering Undergraduates"
+     "title": "A Comparative, Longitudinal Case Study of Two International Research Experiences for Students Programs"
     },
     {
      "year": 2025,
-     "title": "Reflecting on What it Means to be a Faculty Member Using the NPIB Model: A Guide for Self-Reflection"
+     "title": "Integrating Artificial Intelligence into the Classroom and Industry: Preparing the Workforce"
     },
     {
      "year": 2025,
-     "title": "Special Session: Artificial Intelligence for Research and Teaching: Adopting Emerging Technologies in Engineering Education"
+     "title": "Artificial intelligence in engineering education research: Using machine learning models to predict undergraduate engineering students' persistence to graduation"
     },
     {
      "year": 2025,
-     "title": "(WIP) Developing a Generative AI Literacy Module for Engineering Graduate Teaching Assistants: A Model for Engineering Education"
+     "title": "Lessons Learned from 35 Years of Impact in the Leonhard Center for the Enhancement of Engineering Education"
+    },
+    {
+     "year": 2025,
+     "title": "Supporting AI Literacy Development for Graduate Teaching Assistants"
     }
    ],
-   "research_source": "openalex (name match, unchecked)",
-   "openalex": "https://openalex.org/A5004049647",
+   "research_source": "rmd",
    "topics": [
-    "Engineering Education and Pedagogy",
-    "Engineering Education and Curriculum Development",
-    "Innovative Teaching Methods",
-    "Evaluation of Teaching Practices",
-    "Higher Education Research Studies"
+    "Students",
+    "Engineering Education",
+    "Teaching",
+    "Engineering",
+    "Artificial Intelligence",
+    "Professional Development",
+    "Education",
+    "Engineering Faculty"
    ],
    "coauthors": [
+    "aes5356",
     "bjg18",
     "bjs5332",
     "cjl9",
     "ewg10",
     "fxc8",
+    "iee1",
     "iso5023",
     "lxm500",
     "mff5187",
     "mpa13",
     "ncb5048",
+    "nrw6",
     "rls5008",
     "rzr5557",
     "sbv1",
@@ -4545,9 +4602,11 @@
     "sig123",
     "sjw147",
     "sus52",
+    "szg212",
     "szl12",
     "szs339",
-    "vvg104"
+    "vvg104",
+    "zxo100"
    ]
   },
   {
@@ -5168,7 +5227,9 @@
     "mtk2",
     "mzm616",
     "shm126",
-    "szg212"
+    "szg212",
+    "xuh15",
+    "yan5018"
    ]
   },
   {
@@ -5197,31 +5258,41 @@
    "website": "",
    "recent_papers": [
     {
-     "year": 2021,
-     "title": "Examining the impacts of crash data aggregation on SPF estimation"
+     "year": 2025,
+     "title": "Data Analytics for Faculty Success and Career Development"
     },
     {
-     "year": 2021,
-     "title": "Estimating Safety Performance Functions for Two-lane Rural Roads using an Alternative Functional Form for Traffic Volume"
+     "year": 2025,
+     "title": "Safety performance of passing zone segments on two-lane rural highways in Pennsylvania: Comparing crash modification factors from causal inference and unobserved heterogeneity models"
     },
     {
-     "year": 2021,
-     "title": "A Multivariate Random Parameter Crash Frequency Model for Exploring the Associations between Shoulder Rumble Strips on Different Crash Types"
+     "year": 2024,
+     "title": "Comparison of safety effect estimates from propensity scores-potential outcomes framework and empirical Bayes before-after method: Case study of adaptive traffic signal control"
     },
     {
-     "year": 2021,
-     "title": "A Multivariate Random Parameter Crash Frequency Model for Exploring the Associations between Shoulder Rumble Strips on Different Crash Types"
+     "year": 2024,
+     "title": "Crash Modification Factors for High-Tension Cable Median Barriers: An Empirical Bayes Before–After Study"
     },
     {
-     "year": 2020,
-     "title": "Empirical Bayes Before-after Safety Evaluation of Horizontal Curve Pavement Marking Warnings on Two-lane Rural Highways"
+     "year": 2024,
+     "title": "Crash modification factors for high friction surface treatment on horizontal curves of two-lane highways: A combined propensity scores matching and empirical Bayes before-after approach"
     },
     {
-     "year": 2020,
-     "title": "Incorporating Bayesian Methods into the Propensity Score Matching Framework: A No Treatment Effect Analysis"
+     "year": 2023,
+     "title": "Copula-based bivariate count data regression models for simultaneous estimation of crash counts based on severity and number of vehicles"
     }
    ],
-   "research_source": "profile",
+   "research_source": "profile + rmd",
+   "topics": [
+    "Safety",
+    "Road",
+    "Operating Speed",
+    "Crash",
+    "Pennsylvania",
+    "Safety Performance",
+    "Horizontal Curve",
+    "Two Lane Rural Highways"
+   ],
    "coauthors": [
     "avs6897",
     "drc5094",
@@ -5555,11 +5626,11 @@
     },
     {
      "year": 2025,
-     "title": "Safety-Critical Position Control of Robots: A Model-Free Approach"
+     "title": "Safe Robust Control of Nonlinear Systems with Uncertain Regressor and Parameter Vector"
     },
     {
      "year": 2025,
-     "title": "Safe Robust Control of Nonlinear Systems with Uncertain Regressor and Parameter Vector"
+     "title": "Safety-Critical Position Control of Robots: A Model-Free Approach"
     }
    ],
    "research_source": "profile + rmd",
@@ -5681,7 +5752,8 @@
     "fxc4",
     "jms5532",
     "jxo22",
-    "mxs232"
+    "mxs232",
+    "tap103"
    ]
   },
   {
@@ -5699,7 +5771,8 @@
    "coauthors": [
     "bjs5332",
     "rzr5557",
-    "ser163"
+    "ser163",
+    "slc5822"
    ]
   },
   {
@@ -6672,10 +6745,6 @@
     },
     {
      "year": 2025,
-     "title": "Simultaneous measurement of temperature and ionizing radiation dose based on type-II FBGs inscribed in P-doped optical fibers"
-    },
-    {
-     "year": 2025,
      "title": "In-Rod Sensor System Irradiation Test Results with Segmented Fuel Assembly"
     },
     {
@@ -6685,16 +6754,26 @@
     {
      "year": 2021,
      "title": "Upgrading the Breazeale Nuclear Reactor Control Console"
+    },
+    {
+     "year": 2020,
+     "title": "Development of a new neutron imaging facility for radiation science and engineering at the penn state university"
+    },
+    {
+     "year": 2019,
+     "title": "NSUF University Research Reactor Fitness Study Report"
     }
    ],
-   "research_source": "openalex (name match, unchecked)",
-   "openalex": "https://openalex.org/A5111868742",
+   "research_source": "rmd",
    "topics": [
-    "Radiation Detection and Scintillator Technologies",
-    "Nuclear reactor physics and engineering",
-    "Nuclear Physics and Applications",
-    "Pulsed Power Technology Applications",
-    "Ferroelectric and Piezoelectric Materials"
+    "Nuclear Reactor",
+    "Neutrons",
+    "Crystals",
+    "Nuclear Reactors",
+    "X Rays",
+    "Detectors",
+    "Pyroelectricity",
+    "Electrons"
    ],
    "coauthors": [
     "abm6969",
@@ -6856,6 +6935,7 @@
     "jms1257",
     "nxd338",
     "sem2",
+    "slc5822",
     "zxn10"
    ]
   },
@@ -7653,8 +7733,8 @@
     "Ultrasonics and Acoustic Wave Propagation",
     "Non-Destructive Testing Techniques",
     "Carbon Nanotubes in Composites",
-    "Flow Measurement and Analysis",
-    "Photopolymerization techniques and applications"
+    "Photopolymerization techniques and applications",
+    "Structural Health Monitoring Techniques"
    ],
    "coauthors": []
   },
@@ -8233,7 +8313,7 @@
     "Ultrasonics and Acoustic Wave Propagation",
     "Metamaterials and Metasurfaces Applications",
     "Gas Dynamics and Kinetic Theory",
-    "Computational Fluid Dynamics and Aerodynamics"
+    "Cellular and Composite Structures"
    ],
    "coauthors": []
   },
@@ -8390,6 +8470,7 @@
     "qxc35",
     "suz10",
     "wvh5223",
+    "xuh15",
     "yxw30"
    ]
   },
@@ -8828,7 +8909,7 @@
     },
     {
      "year": 2026,
-     "title": "Stability of performance in a hierarchical system during isometric force production and effects of visual feedback"
+     "title": "Minimizing Sensory Habituation in Nerve Stimulation Through Strategic Temporal Stimulation Patterns"
     },
     {
      "year": 2026,
@@ -9059,40 +9140,51 @@
    "website": "",
    "recent_papers": [
     {
-     "year": 2025,
-     "title": "Midlife Vascular Risk Factors, Parkinson Disease, and Parkinson Disease-Dementia: The ARIC Study"
-    },
-    {
-     "year": 2025,
-     "title": "Fluorine-free radiative cooling paints and reproducible assessment"
-    },
-    {
-     "year": 2025,
-     "title": "Sex differences in peripheral and central dysregulation of the kynurenine pathway in Parkinson’s disease"
-    },
-    {
-     "year": 2025,
-     "title": "Neuron-derived circulating miRNAs reveal lead (Pb) as a key component of metal mixtures exposure"
+     "year": 2024,
+     "title": "Neuropathological findings and in vivo imaging correlates of the red nucleus compared to those of the substantia nigra pars compacta in parkinsonisms"
     },
     {
      "year": 2024,
-     "title": "Clinical progression of Parkinson's disease in the early 21st century: Insights from the accelerating medicine partnership (AMP-PD) data"
+     "title": "High-Yield α-Synuclein Purification and Ionic Strength Modification Pivotal to Seed Amplification Assay Performance and Reproducibility"
+    },
+    {
+     "year": 2024,
+     "title": "Design and methods of the mobile assessment of cognition, environment, and sleep (MACES) feasibility study in newly diagnosed breast cancer patients"
+    },
+    {
+     "year": 2024,
+     "title": "Prevalence of Late-Stage Parkinson's Disease in the US Healthcare System: Insights from TriNetX"
+    },
+    {
+     "year": 2024,
+     "title": "Air Pollutants and Risk of Parkinson’s Disease among Women in the Sister Study"
+    },
+    {
+     "year": 2023,
+     "title": "Seeding and amplifying parkinsonism research"
     }
    ],
-   "research_source": "openalex (name match, unchecked)",
-   "openalex": "https://openalex.org/A5110938740",
+   "research_source": "rmd",
    "topics": [
-    "Parkinson's Disease Mechanisms and Treatments",
-    "Dementia and Cognitive Impairment Research",
-    "Motor Control and Adaptation",
-    "Functional Brain Connectivity Studies",
-    "Deep Brain Stimulation and Movement Disorders"
+    "Parkinson's Disease",
+    "Parkinson Disease",
+    "Magnetic Resonance Imaging",
+    "Substantia Nigra Pars Compacta",
+    "Parkinsonism",
+    "Manganese",
+    "Synuclein",
+    "Welders"
    ],
    "coauthors": [
     "bel3",
     "dhw",
+    "luh378",
+    "msj5470",
+    "nxd338",
     "rfk102",
-    "xxl213"
+    "xxl213",
+    "yan5018",
+    "yzz130"
    ]
   },
   {
@@ -9353,8 +9445,20 @@
    "website": "",
    "recent_papers": [
     {
+     "year": 2026,
+     "title": "Replacing Diesel Engines with CNG Engines - Impact on Emissions, Based on Chassis Dynamometer Tests of Medium and Heavy-Duty Buses"
+    },
+    {
+     "year": 2025,
+     "title": "Hil test bench for development of hcng flex-fuel sensor and control strategy for a series HEV APU"
+    },
+    {
+     "year": 2023,
+     "title": "A FLEX-FUEL SENSOR AND CONTROL STRATEGY FOR VARIABLE CONCENTRATIONS OF HYDROGEN-NATURAL GAS BLEND FUEL IN AN INTERNAL COMBUSTION ENGINE"
+    },
+    {
      "year": 2021,
-     "title": "Comparison of emissions measurement methods based on chassis dynamometer testing"
+     "title": "Comparison of Emissions Measurement Methods based on Chassis Dynamometer Testing"
     },
     {
      "year": 2019,
@@ -9363,21 +9467,19 @@
     {
      "year": 2018,
      "title": "Effect of aromatic fuels and premixing on aromatic species and soot distributions in laminar, co-flow flames at atmospheric pressure"
-    },
-    {
-     "year": 2018,
-     "title": "Effect of fuel composition on soot and aromatic species distribution in laminar co-flow diffusion flames - Part 1: Non-premixed fuel"
-    },
-    {
-     "year": 2018,
-     "title": "Effect of fuel composition on soot and aromatic species distribution in laminar co-flow diffusion flames - Part 2: partially premixed fuel"
-    },
-    {
-     "year": 2017,
-     "title": "Effects of fuel molecular weight on emissions in a jet flame and a model gas turbine combustor"
     }
    ],
-   "research_source": "profile",
+   "research_source": "rmd",
+   "topics": [
+    "Soot",
+    "Flames",
+    "Flame",
+    "Volume Fraction",
+    "Ethylene",
+    "Fuel",
+    "Air",
+    "Soot Volume Fraction"
+   ],
    "coauthors": [
     "dxk6",
     "jkx5175",
@@ -9487,7 +9589,7 @@
     "Engineering Education and Curriculum Development",
     "Entrepreneurship Studies and Influences",
     "Educational Technology and Assessment",
-    "Biomedical and Engineering Education"
+    "Career Development and Diversity"
    ],
    "coauthors": []
   },
@@ -9666,7 +9768,7 @@
     "Direction-of-Arrival Estimation Techniques",
     "Advanced Wireless Communication Techniques",
     "Fluid Dynamics and Turbulent Flows",
-    "Ultrasonics and Acoustic Wave Propagation"
+    "Reproductive Health and Contraception"
    ],
    "coauthors": [
     "cfa5361",
@@ -9963,7 +10065,8 @@
     "alz3",
     "dhc13",
     "pjb28",
-    "tzp225"
+    "tzp225",
+    "xuh15"
    ]
   },
   {
@@ -10391,10 +10494,6 @@
    "recent_papers": [
     {
      "year": 2024,
-     "title": "Framework for PPP partner selection in K-12 educational facility procurement"
-    },
-    {
-     "year": 2024,
      "title": "Sustainability's three principal dimensions versus climate change act 2008: A retrospective numerical modelling"
     },
     {
@@ -10407,14 +10506,18 @@
     },
     {
      "year": 2023,
-     "title": "Framework for PPP Partner Selection in K-12 Educational Facility Procurement"
+     "title": "Framework for PPP partner selection in K-12 educational facility procurement"
     },
     {
      "year": 2023,
      "title": "Slow Adoption of Building Information Modeling: Comparing Viewpoints of Designers and Contractors"
+    },
+    {
+     "year": 2023,
+     "title": "Teachers' Perceptions of Digital Learning Approaches and Practices in Challenging Times"
     }
    ],
-   "research_source": "profile",
+   "research_source": "profile + rmd",
    "coauthors": []
   },
   {
@@ -10616,7 +10719,9 @@
    ],
    "coauthors": [
     "dfw5430",
+    "mxs7381",
     "sfc5185",
+    "shk10",
     "sjl6054"
    ]
   },
@@ -10713,6 +10818,7 @@
     "fxc4",
     "gxt29",
     "gzn5099",
+    "huk29",
     "huy1",
     "huy25",
     "jar403",
@@ -10724,6 +10830,7 @@
     "mah37",
     "muz16",
     "mxl46",
+    "mxs7381",
     "oga5061",
     "pjd17",
     "quw6",
@@ -10809,31 +10916,41 @@
    "website": "",
    "recent_papers": [
     {
-     "year": 2019,
-     "title": "Waterless Bridge Joint Cleaning"
+     "year": 2017,
+     "title": "A web-based information management system for bus test data for the Pennsylvania transportation institute"
     },
     {
      "year": 2016,
-     "title": "Recovery of Tail Pipe Species Concentrations Signals and its Effect on Emissions Calculations from Raw Exhaust Gas Streams during Chassis Dynamometer Tests"
+     "title": "Recovery of Tail Pipe Species Concentrations and Its Effect on Emissions Calculations from Raw Exhaust Gas Streams during Chassis Dynamometer Tests"
     },
     {
      "year": 2015,
-     "title": "Uncertainties in Measurements of Emissions in a Partial Flow Sampling System"
-    },
-    {
-     "year": 2015,
-     "title": "Advanced Low-Floor Vehicle (ALFV) Specification Research"
+     "title": "Uncertainties in emissions measurements in a partial flow sampling system"
     },
     {
      "year": 2013,
-     "title": "Uncertainties in Measurements of Emissions in Chassis Dynamometer Tests"
+     "title": "Uncertainties in measurements of emissions in chassis dynamometer tests"
     },
     {
      "year": 2008,
-     "title": "Weigh-In-Motion Studies Using Strip-Type Sensors: the Preliminary Results"
+     "title": "A Web-Based Information Management System for Bus Test Data for the Pennsylvania Transportation Institute"
+    },
+    {
+     "year": 2008,
+     "title": "Weigh-in-motion studies using strip-type sensors: The preliminary results"
     }
    ],
-   "research_source": "profile",
+   "research_source": "profile + rmd",
+   "topics": [
+    "Information Management",
+    "Testing",
+    "Measurement Uncertainty",
+    "Test",
+    "Dilution",
+    "Sampling",
+    "Emission Measurement",
+    "Chassis Dynamometer"
+   ],
    "coauthors": [
     "ssi105"
    ]
@@ -11130,15 +11247,15 @@
     },
     {
      "year": 2026,
-     "title": "Logic-Based Verification of Task Allocation for LLM-Enabled Multi-Agent Manufacturing Systems"
-    },
-    {
-     "year": 2026,
-     "title": "NeuroSymbolic Robustness Analysis for Discrete Systems with Respect to Transition Deviations"
+     "title": "Attack-Resilient Control of Finite-State Cyber-Physical Systems via Inspection States"
     },
     {
      "year": 2026,
      "title": "Online Model-Based Fault-Tolerant Control Using Finite State Automata"
+    },
+    {
+     "year": 2026,
+     "title": "NeuroSymbolic Robustness Analysis for Discrete Systems with Respect to Transition Deviations"
     },
     {
      "year": 2026,
@@ -11980,6 +12097,8 @@
     "exp412",
     "fus191",
     "huk29",
+    "mbp6011",
+    "mxs7381",
     "mzp5837",
     "tnj1"
    ]
@@ -12395,6 +12514,7 @@
     "jqw5965",
     "jxy30",
     "lqc3",
+    "lqc5822",
     "lxr28",
     "nbl5288",
     "pmg14",
@@ -13119,7 +13239,7 @@
    "recent_papers": [
     {
      "year": 2026,
-     "title": "Memristor-Based Pulse Width Modulation Circuit for Power Converters with Programmable Frequencies"
+     "title": "An Online Convolutional Neural Network Based Method for Open-Circuit Fault Diagnosis in Three-Phase Inverters Under Extremely Unbalanced Loading Condition"
     },
     {
      "year": 2026,
@@ -13131,15 +13251,15 @@
     },
     {
      "year": 2026,
-     "title": "An Online Convolutional Neural Network Based Method for Open-Circuit Fault Diagnosis in Three-Phase Inverters Under Extremely Unbalanced Loading Condition"
+     "title": "Memristor-Based Pulse Width Modulation Circuit for Power Converters with Programmable Frequencies"
+    },
+    {
+     "year": 2025,
+     "title": "Convolutional Neural Network-Based Park's Vector Trajectory Recognition for IGBT Open-Circuit Fault Diagnosis in Three-Phase Inverters"
     },
     {
      "year": 2025,
      "title": "A 20-kHz Memristor-based Pulse Width Modulation for Power Converters"
-    },
-    {
-     "year": 2025,
-     "title": "Early Detection of Wildfires Based on Overhead Transmission Line Parameters"
     }
    ],
    "research_source": "profile + rmd",
@@ -13612,15 +13732,15 @@
     },
     {
      "year": 2025,
+     "title": "Characterizing the System Overhead of Discrete Noise Generation for Differential Privacy"
+    },
+    {
+     "year": 2025,
      "title": "SVDE: Serverless Framework for Low-Latency Video Analytic Queries With Hardware Disaggregation"
     },
     {
      "year": 2025,
      "title": "In-depth Characterization of Machine Learning on an Optimized Multi-party Computing Library"
-    },
-    {
-     "year": 2025,
-     "title": "Characterizing the System Overhead of Discrete Noise Generation for Differential Privacy"
     }
    ],
    "research_source": "rmd",
@@ -13715,7 +13835,7 @@
     },
     {
      "year": 2025,
-     "title": "Stochastic Compositional Minimax Optimization with Provable Convergence Guarantees"
+     "title": "Low-rank Momentum Factorization for Memory Efficient Training"
     }
    ],
    "research_source": "profile + rmd",
@@ -13846,8 +13966,43 @@
     "Materials and Nanotechnology"
    ],
    "website": "",
-   "recent_papers": [],
-   "research_source": "profile",
+   "recent_papers": [
+    {
+     "year": 2026,
+     "title": "Inferring surface slip in active colloids from flow fields using physics-informed neural networks"
+    },
+    {
+     "year": 2026,
+     "title": "Structure and memory control self-diffusion in active matter"
+    },
+    {
+     "year": 2025,
+     "title": "Single-file diffusion of active Brownian particles"
+    },
+    {
+     "year": 2025,
+     "title": "Sedimentation equilibrium as a probe of the pressure equation of state of active colloids"
+    },
+    {
+     "year": 2024,
+     "title": "Dynamic Partitioning of Surfactants into Nonequilibrium Emulsion Droplets"
+    },
+    {
+     "year": 2024,
+     "title": "Orbits, Spirals, and Trapped States: Dynamics of a Phoretic Janus Particle in a Radial Concentration Gradient"
+    }
+   ],
+   "research_source": "profile + rmd",
+   "topics": [
+    "Colloid",
+    "Colloids",
+    "Self Assembly",
+    "Solar Cell",
+    "Compressibility",
+    "Active Brownian Particles",
+    "Brownian Particle",
+    "Simulation"
+   ],
    "coauthors": []
   },
   {
@@ -14556,15 +14711,15 @@
     },
     {
      "year": 2026,
+     "title": "Baiting AI: Deceptive Adversary Against AI-Protected Industrial Infrastructures"
+    },
+    {
+     "year": 2026,
      "title": "Guardians of the Air: In-Device Detection of 5G Control-Plane Threats"
     },
     {
      "year": 2026,
      "title": "Chain-of-Thought Driven Adversarial Scenario Extrapolation for Robust Language Models"
-    },
-    {
-     "year": 2026,
-     "title": "Baiting AI: Deceptive Adversary Against AI-Protected Industrial Infrastructures"
     },
     {
      "year": 2025,
@@ -14814,9 +14969,46 @@
    "email": "ahm5321@psu.edu",
    "areas": [],
    "website": "",
-   "recent_papers": [],
-   "research_source": "",
-   "coauthors": []
+   "recent_papers": [
+    {
+     "year": 2026,
+     "title": "Analysis of Reservoir Parameters in Relation to Optimal Well Spacing in the Marcellus Shale Formation"
+    },
+    {
+     "year": 2026,
+     "title": "Limitations of Enhanced Alkalinity in Promoting CO<sub>2</sub> Mineralization in Natural Basalt"
+    },
+    {
+     "year": 2025,
+     "title": "Impacts of biogeochemical reactions on underground hydrogen storage in porous reservoirs"
+    },
+    {
+     "year": 2025,
+     "title": "For geological carbon sequestration to work, we need a geospatial planning policy"
+    },
+    {
+     "year": 2025,
+     "title": "Environmental Considerations: Stewarding Responsible Geothermal Development"
+    },
+    {
+     "year": 2024,
+     "title": "Comparing green hydrogen and green ammonia as energy carriers in utility-scale transport and subsurface storage"
+    }
+   ],
+   "research_source": "rmd",
+   "topics": [
+    "Shale",
+    "Carbon Dioxide",
+    "Basalt",
+    "Mineral",
+    "Carbonate",
+    "Porosity",
+    "Enhanced Oil Recovery",
+    "Fluid"
+   ],
+   "coauthors": [
+    "mxw1118"
+   ]
   },
   {
    "uid": "lmm7405",
@@ -14892,6 +15084,7 @@
     "jzm14",
     "kwl3",
     "mbp11",
+    "mpa13",
     "mzb5025",
     "ncb5048",
     "nfs5403",
@@ -16211,6 +16404,10 @@
    "recent_papers": [
     {
      "year": 2026,
+     "title": "Confinement-driven selectivity for alkanol dehydration in Ti-BEA zeolites"
+    },
+    {
+     "year": 2026,
      "title": "Oxygen-containing Functional Groups of Activated Carbon and Structural Branching of Per- and Polyfluoroalkyl Substances on Adsorption"
     },
     {
@@ -16224,10 +16421,6 @@
     {
      "year": 2025,
      "title": "Alkali and alkaline earth ion exchange affinity in ETS-10 toward aqueous lithium separation"
-    },
-    {
-     "year": 2025,
-     "title": "Hydrocarbon Deposition during Polyolefin Upcycling: Irreversible Adsorption and Surface Reactions of Polyethylene and Ethylene Oligomers on Silica Supports"
     },
     {
      "year": 2025,
@@ -16638,13 +16831,15 @@
     "mff5187",
     "mpa13",
     "ncb5048",
+    "nrw6",
     "rls5008",
     "rzr5557",
     "sbv1",
     "ser163",
     "slc5822",
     "szl12",
-    "szs339"
+    "szs339",
+    "zxo100"
    ]
   },
   {
@@ -16698,12 +16893,15 @@
     "aub1526",
     "cdr10",
     "fus191",
+    "iso5023",
     "jxp400",
     "lxm500",
     "mxf36",
     "mxl46",
     "mxs232",
+    "nrw6",
     "shk10",
+    "slc5822",
     "vxg8"
    ]
   },
@@ -16922,10 +17120,6 @@
    "recent_papers": [
     {
      "year": 2026,
-     "title": "Addressing limitations in the aggregation of archival fatigue data for an additively manufactured titanium alloy"
-    },
-    {
-     "year": 2026,
      "title": "Reduced low-temperature Charpy impact energy in additively manufactured duplex stainless steels"
     },
     {
@@ -16939,23 +17133,36 @@
     {
      "year": 2025,
      "title": "Contributions of sub-surface intergranular phases on fatigue crack initiation in additively manufactured austenitic stainless steel"
+    },
+    {
+     "year": 2024,
+     "title": "Modelling of cracking during beam oscillation laser welding of a creep-resistant nickel alloy"
+    },
+    {
+     "year": 2024,
+     "title": "Developing statistical tools to analyze historical stress-controlled fatigue data in additively manufactured austenitic stainless steel"
     }
    ],
-   "research_source": "openalex (name match, unchecked)",
-   "openalex": "https://openalex.org/A5068137068",
+   "research_source": "rmd",
    "topics": [
-    "Additive Manufacturing Materials and Processes",
-    "Welding Techniques and Residual Stresses",
-    "High Temperature Alloys and Creep",
-    "Microstructure and Mechanical Properties of Steels",
-    "Advanced Welding Techniques Analysis"
+    "Lasers",
+    "Additive Manufacturing",
+    "Microstructure",
+    "3d Printers",
+    "Directed Energy Deposition",
+    "Austenitic Stainless Steel",
+    "Geometry",
+    "Three Dimensional Printing"
    ],
    "coauthors": [
+    "amb961",
     "aub1526",
     "axs18",
+    "dcb19",
     "jms11028",
     "mxf36",
-    "rfh13"
+    "rfh13",
+    "tje1"
    ]
   },
   {
@@ -17186,7 +17393,10 @@
     "Nitride",
     "Thin Films"
    ],
-   "coauthors": []
+   "coauthors": [
+    "mxs7381",
+    "sjl6054"
+   ]
   },
   {
    "uid": "mbp11",
@@ -18132,30 +18342,40 @@
    "recent_papers": [
     {
      "year": 2025,
-     "title": "Choosing Between Undergraduate Engineering and Engineering Technology Academic Programs for Student Veterans"
-    },
-    {
-     "year": 2025,
-     "title": "Artificial intelligence in engineering education research: Using machine learning models to predict undergraduate engineering students' persistence to graduation"
-    },
-    {
-     "year": 2025,
-     "title": "Data Analytics for Faculty Success and Career Development"
-    },
-    {
-     "year": 2025,
-     "title": "Survey of Research-focused Engineering Programs and Modern Technical Communication Learning Outcomes"
-    },
-    {
-     "year": 2025,
-     "title": "Choosing Between Undergraduate Engineering and Engineering Technology Academic Programs for Student Veterans"
+     "title": "Professional Skill Development in Engineering Economics and Project Management"
     },
     {
      "year": 2025,
      "title": "General Perceptions of Student Veterans Based on Faculty and Staff Role and Level"
+    },
+    {
+     "year": 2025,
+     "title": "Data Analytics for Engineering Student Success and College Operations"
+    },
+    {
+     "year": 2025,
+     "title": "Choosing between undergraduate engineering and engineering technology academic programs for student veterans"
+    },
+    {
+     "year": 2025,
+     "title": "Cultivating Global Leadership in Engineering: Insights from a Gateway Course"
+    },
+    {
+     "year": 2024,
+     "title": "Machine Learning Tools in the Technical Writing Classroom: A Modular Approach"
     }
    ],
-   "research_source": "profile",
+   "research_source": "rmd",
+   "topics": [
+    "Students",
+    "Communication Skill",
+    "Best Practice",
+    "Learning Management System",
+    "Communication",
+    "Time Management",
+    "Engineering Student",
+    "Instructional Design"
+   ],
    "coauthors": [
     "aem34",
     "bjs5332",
@@ -18590,15 +18810,15 @@
     },
     {
      "year": 2026,
-     "title": "How Fare-Free Transit Policies Impact Transit Usage and Mode Shift"
-    },
-    {
-     "year": 2026,
-     "title": "High Fare Sensitivity Among Fare-Free Transit Users: A Comparative Approach Using Cumulative Linked Mixed Models"
-    },
-    {
-     "year": 2026,
      "title": "Assessing ridership impacts of fare-free transit policies through agency- and neighborhood-level models"
+    },
+    {
+     "year": 2026,
+     "title": "Would Removing Fares Impact Security Incidents in Transit Systems? Evidence from the U.S. Bus Agencies"
+    },
+    {
+     "year": 2026,
+     "title": "Detecting Bot-Generated Responses in Online Surveys Using Machine Learning Methods"
     }
    ],
    "research_source": "profile + rmd",
@@ -19386,6 +19606,8 @@
    "research_source": "",
    "coauthors": [
     "gum53",
+    "mxs7381",
+    "sfc5185",
     "shk10"
    ]
   },
@@ -20450,9 +20672,41 @@
    "email": "mxs7381@psu.edu",
    "areas": [],
    "website": "https://sites.psu.edu/shinlab/",
-   "recent_papers": [],
-   "research_source": "",
-   "coauthors": []
+   "recent_papers": [
+    {
+     "year": 2026,
+     "title": "Self-assembled Membranes for High Ion Selectivity and Proton Blocking in Electrochemical Applications"
+    },
+    {
+     "year": 2025,
+     "title": "A New Anti-biofouling Microfiltration: Combining Sharkskin-inspired Topology with In-situ Silver Nanoparticles"
+    },
+    {
+     "year": 2025,
+     "title": "Biopolymer-supported Thin-film Composite Membranes for Reverse Osmosis"
+    },
+    {
+     "year": 2025,
+     "title": "Expanding Interfacial Polymerization for Gas Separation beyond Water Purification"
+    },
+    {
+     "year": 2025,
+     "title": "Optimized Ion-Transport Properties of Diallylammonium-cyclopolymerized Anion-exchange Membranes for High-performance Water Electrolysis"
+    },
+    {
+     "year": 2024,
+     "title": "High-flux Polyamide Thin-film Composite Membranes Consisting of Tröger's Base Motif with Enhanced Microporosity for Nanofiltration"
+    }
+   ],
+   "research_source": "rmd",
+   "coauthors": [
+    "huk29",
+    "jmr8986",
+    "mbp6011",
+    "sfc5185",
+    "shk10",
+    "sjl6054"
+   ]
   },
   {
    "uid": "yks2",
@@ -21101,27 +21355,37 @@
      "title": "Assessing Compaction Quality Using Light Weight Deflectometer: Laboratory versus Field Conditions"
     },
     {
-     "year": 2024,
-     "title": "How Good Are Thin Asphalt Overlays?"
+     "year": 2025,
+     "title": "The curing time effect on SBS-modified asphalt performance: a combined molecular dynamics and mechanical testing study"
     },
     {
      "year": 2024,
      "title": "Preserving Pavements Using High Performance Thin Asphalt Overlays"
     },
     {
+     "year": 2024,
+     "title": "How Good Are Thin Asphalt Overlays?"
+    },
+    {
+     "year": 2024,
+     "title": "Laboratory Performance of Polymer-Modified Asphalt Binders and Mixtures at Low Temperature"
+    },
+    {
      "year": 2023,
      "title": "Establishing Density-Based Mix Design for Cold Recycled Asphalt Mixtures"
-    },
-    {
-     "year": 2023,
-     "title": "Evaluating the Effect of Different Moisture Conditioning Protocols on Asphalt Concrete Moisture Damage Resistance"
-    },
-    {
-     "year": 2023,
-     "title": "Laboratory Performance of Polymer Modified Asphalt Binders and Mixtures at Low Temperature"
     }
    ],
-   "research_source": "profile",
+   "research_source": "profile + rmd",
+   "topics": [
+    "Asphalt Concrete",
+    "Asphalt",
+    "Temperature",
+    "Testing",
+    "Asphalt Mixture",
+    "Binders",
+    "Pavements",
+    "Reclaimed Asphalt Pavement"
+   ],
    "coauthors": [
     "cml18",
     "sms26",
@@ -21220,7 +21484,7 @@
     "Advanced Antenna and Metasurface Technologies",
     "Microwave Engineering and Waveguides",
     "Antenna Design and Optimization",
-    "Full-Duplex Wireless Communications"
+    "Electromagnetic Scattering and Analysis"
    ],
    "coauthors": [
     "dhw",
@@ -21747,8 +22011,13 @@
     "Precision Medicine"
    ],
    "website": "https://sites.psu.edu/snnclab/",
-   "recent_papers": [],
-   "research_source": "profile",
+   "recent_papers": [
+    {
+     "year": null,
+     "title": "Decoding Cognitive Flexibility with EEG in Individuals with Depression and Suicide Attempts"
+    }
+   ],
+   "research_source": "profile + rmd",
    "coauthors": [
     "gxc27",
     "tfl12"
@@ -22465,15 +22734,15 @@
    "recent_papers": [
     {
      "year": 2026,
-     "title": "Heterogeneous ferroelectricity and conductivity of oxidized BaTiO 3 crystals: Role of nanoscale phase segregation in the surface region"
-    },
-    {
-     "year": 2026,
      "title": "Samples and Characterizations for An Automated Magnetron Sputtering Chamber for Ferroelectric Thin Film Deposition"
     },
     {
      "year": 2026,
      "title": "An automated magnetron sputtering chamber for ferroelectric thin film deposition"
+    },
+    {
+     "year": 2026,
+     "title": "Heterogeneous ferroelectricity and conductivity of oxidized BaTiO 3 crystals: Role of nanoscale phase segregation in the surface region"
     },
     {
      "year": 2026,
@@ -23231,8 +23500,8 @@
     "Artificial Intelligence in Education",
     "Construction Project Management and Performance",
     "Artificial Intelligence in Healthcare and Education",
-    "Engineering Education and Pedagogy",
-    "Engineering Education and Curriculum Development"
+    "Engineering Education and Curriculum Development",
+    "Civil and Structural Engineering Research"
    ],
    "coauthors": []
   },
@@ -23407,8 +23676,8 @@
    "openalex": "https://openalex.org/A5090161433",
    "topics": [
     "Vibration and Dynamic Analysis",
-    "Scientific Measurement and Uncertainty Evaluation",
     "Aeroelasticity and Vibration Control",
+    "Scientific Measurement and Uncertainty Evaluation",
     "Gear and Bearing Dynamics Analysis",
     "Advanced Measurement and Metrology Techniques"
    ],
@@ -23819,6 +24088,7 @@
    "recent_papers": [],
    "research_source": "profile",
    "coauthors": [
+    "ahm5321",
     "fus191",
     "hzs5373",
     "pxw28",
@@ -23884,7 +24154,8 @@
     "nuz2",
     "qxc35",
     "shk10",
-    "xul34"
+    "xul34",
+    "yzz130"
    ]
   },
   {
@@ -24201,11 +24472,14 @@
    ],
    "coauthors": [
     "amj15",
+    "iso5023",
     "kbv5173",
     "lxl35",
     "lxm500",
+    "slc5822",
     "wdb3",
-    "xzl123"
+    "xzl123",
+    "zxo100"
    ]
   },
   {
@@ -25427,11 +25701,11 @@
     },
     {
      "year": 2026,
-     "title": "A direct numerical simulation investigation of the slingshot effect"
+     "title": "Turbulence characteristics of separated flows"
     },
     {
      "year": 2026,
-     "title": "Turbulence characteristics of separated flows"
+     "title": "A direct numerical simulation investigation of the slingshot effect"
     },
     {
      "year": 2026,
@@ -25441,8 +25715,8 @@
    "research_source": "profile + rmd",
    "topics": [
     "Direct Numerical Simulation",
-    "Large Eddy Simulation",
     "Boundary Layer",
+    "Large Eddy Simulation",
     "Reynolds Number",
     "Learning System",
     "Turbulence",
@@ -25538,6 +25812,7 @@
     "mjj5508",
     "mut11",
     "mzk13",
+    "nxd338",
     "sbh5767",
     "sdm5500",
     "sjm7535",
@@ -25547,6 +25822,7 @@
     "vfm5153",
     "vvg104",
     "vxg8",
+    "xuh15",
     "yks2",
     "yqj5201"
    ]
@@ -25938,6 +26214,10 @@
    "recent_papers": [
     {
      "year": 2026,
+     "title": "Automating creativity assessment in engineering design: A psychometric validation of AI-generated items of the design problem task"
+    },
+    {
+     "year": 2026,
      "title": "Increasing Success for S-STEM Scholars at Small, Private, Rural Universities"
     },
     {
@@ -25945,23 +26225,29 @@
      "title": "Lessons Learned from 35 Years of Impact in the Leonhard Center for the Enhancement of Engineering Education"
     },
     {
-     "year": 2024,
-     "title": "Student preferences and performance in active learning online environments"
+     "year": 2025,
+     "title": "Lessons Learned: 35 Years of Impact of the Leonhard Center for the Introduction"
     },
     {
      "year": 2024,
-     "title": "“Tricks of the Trade”: Sharing the Experiences of Queer and Trans Graduate Students"
+     "title": "Work-In-Progress: Faculty and Student Perceptions of the Integration of Arts-Related Material into Engineering Courses and Curricula"
     },
     {
      "year": 2024,
-     "title": "Lessons Learned: Summer Book Club to Promote Reflection among Engineering Faculty on Mental Health of Students"
-    },
-    {
-     "year": 2024,
-     "title": "Faculty and Student Perceptions of the Integration of Arts-related Material into Engineering Courses and Curricula"
+     "title": "Board 121: Lessons Learned: Mapping and Mobilizing Faculty Assets for Creating Faculty-Development Programs in Engineering Ethics Education"
     }
    ],
-   "research_source": "profile",
+   "research_source": "profile + rmd",
+   "topics": [
+    "Students",
+    "Engineering",
+    "Teaching",
+    "Education",
+    "Student",
+    "Entrepreneurship",
+    "Mindset",
+    "Creative Process"
+   ],
    "coauthors": [
     "axl4",
     "baf120",
@@ -25975,6 +26261,7 @@
     "jvu1",
     "kbm10",
     "mjs436",
+    "mpa13",
     "pxs990",
     "rls5008",
     "rml167",
@@ -25996,11 +26283,11 @@
    "recent_papers": [
     {
      "year": 2025,
-     "title": "Nuclear Cybersecurity Education Using Asherah and ARCADE Simulation Environments"
+     "title": "Nuclear Security Education at Penn State University"
     },
     {
      "year": 2025,
-     "title": "Nuclear Security Education at Penn State University"
+     "title": "Nuclear Cybersecurity Education Using Asherah and ARCADE Simulation Environments"
     },
     {
      "year": 2024,
@@ -26015,11 +26302,11 @@
      "title": "Nuclear Cybersecurity Course Development"
     },
     {
-     "year": 2024,
-     "title": "Opportunities for the Application of Artificial Intelligence in Physical Security Risk Assessment"
+     "year": 2023,
+     "title": "Advanced Reactor Security-by-Design with AVERT® Physical Security (AVERT-PS) Modeling and Simulation"
     }
    ],
-   "research_source": "profile",
+   "research_source": "rmd",
    "coauthors": []
   },
   {
@@ -26356,6 +26643,7 @@
     "jmr31",
     "jxx10",
     "jxy30",
+    "lqc5822",
     "lxr28",
     "lzk12",
     "mbp11",
@@ -26363,9 +26651,11 @@
     "mxl46",
     "nuz2",
     "oga5061",
+    "quw6",
     "tzz5199",
     "wmz5108",
     "wpb5",
+    "xuh15",
     "xul34",
     "xvw5285",
     "yks2",
@@ -26760,11 +27050,11 @@
     },
     {
      "year": 2026,
-     "title": "Benchmarking black-box and mathematical programming optimization for building operation optimization"
+     "title": "Free cooling in data centers: Principles, technologies, and applications"
     },
     {
      "year": 2026,
-     "title": "Free cooling in data centers: Principles, technologies, and applications"
+     "title": "Benchmarking black-box and mathematical programming optimization for building operation optimization"
     }
    ],
    "research_source": "profile + rmd",
@@ -27118,6 +27408,16 @@
    "papers": 2
   },
   {
+   "a": "aes5356",
+   "b": "slc5822",
+   "papers": 1
+  },
+  {
+   "a": "ahm5321",
+   "b": "mxw1118",
+   "papers": 1
+  },
+  {
    "a": "aim127",
    "b": "czr58",
    "papers": 3
@@ -27315,6 +27615,11 @@
   {
    "a": "amb961",
    "b": "rws100",
+   "papers": 3
+  },
+  {
+   "a": "amb961",
+   "b": "tap103",
    "papers": 3
   },
   {
@@ -27695,7 +28000,7 @@
   {
    "a": "axl4",
    "b": "eao4",
-   "papers": 1
+   "papers": 2
   },
   {
    "a": "axl4",
@@ -27720,7 +28025,7 @@
   {
    "a": "axl4",
    "b": "ser163",
-   "papers": 1
+   "papers": 2
   },
   {
    "a": "axl4",
@@ -29216,6 +29521,11 @@
    "a": "dcb19",
    "b": "snb10",
    "papers": 1
+  },
+  {
+   "a": "dcb19",
+   "b": "tap103",
+   "papers": 2
   },
   {
    "a": "dcb19",
@@ -30925,7 +31235,7 @@
   {
    "a": "gzn5099",
    "b": "mjj13",
-   "papers": 4
+   "papers": 5
   },
   {
    "a": "gzn5099",
@@ -31064,8 +31374,18 @@
   },
   {
    "a": "huk29",
+   "b": "mxs7381",
+   "papers": 4
+  },
+  {
+   "a": "huk29",
    "b": "sfc5185",
    "papers": 2
+  },
+  {
+   "a": "huk29",
+   "b": "shk10",
+   "papers": 1
   },
   {
    "a": "huk29",
@@ -31248,6 +31568,11 @@
    "papers": 2
   },
   {
+   "a": "iee1",
+   "b": "slc5822",
+   "papers": 2
+  },
+  {
    "a": "iks5301",
    "b": "mps6990",
    "papers": 4
@@ -31324,6 +31649,11 @@
   },
   {
    "a": "iso5023",
+   "b": "nrw6",
+   "papers": 1
+  },
+  {
+   "a": "iso5023",
    "b": "rls5008",
    "papers": 1
   },
@@ -31345,7 +31675,7 @@
   {
    "a": "iso5023",
    "b": "slc5822",
-   "papers": 16
+   "papers": 22
   },
   {
    "a": "iso5023",
@@ -31355,6 +31685,11 @@
   {
    "a": "iso5023",
    "b": "szs339",
+   "papers": 1
+  },
+  {
+   "a": "iso5023",
+   "b": "zxo100",
    "papers": 1
   },
   {
@@ -31561,6 +31896,11 @@
    "a": "jdm5407",
    "b": "mbp11",
    "papers": 11
+  },
+  {
+   "a": "jdm5407",
+   "b": "mpa13",
+   "papers": 1
   },
   {
    "a": "jdm5407",
@@ -32009,6 +32349,16 @@
   },
   {
    "a": "jmr8986",
+   "b": "mxs7381",
+   "papers": 1
+  },
+  {
+   "a": "jmr8986",
+   "b": "sfc5185",
+   "papers": 1
+  },
+  {
+   "a": "jmr8986",
    "b": "shk10",
    "papers": 1
   },
@@ -32221,6 +32571,11 @@
    "a": "jul572",
    "b": "lqc3",
    "papers": 1
+  },
+  {
+   "a": "jul572",
+   "b": "lqc5822",
+   "papers": 3
   },
   {
    "a": "jul572",
@@ -32610,7 +32965,7 @@
   {
    "a": "kat18",
    "b": "mpa13",
-   "papers": 1
+   "papers": 2
   },
   {
    "a": "kat18",
@@ -32650,7 +33005,7 @@
   {
    "a": "kbm10",
    "b": "mjs436",
-   "papers": 2
+   "papers": 3
   },
   {
    "a": "kbm10",
@@ -32660,7 +33015,7 @@
   {
    "a": "kbm10",
    "b": "ser163",
-   "papers": 2
+   "papers": 3
   },
   {
    "a": "kbm10",
@@ -32885,7 +33240,7 @@
   {
    "a": "lqc5822",
    "b": "quw6",
-   "papers": 1
+   "papers": 2
   },
   {
    "a": "lqc5822",
@@ -32895,7 +33250,12 @@
   {
    "a": "lqc5822",
    "b": "wfy5054",
-   "papers": 2
+   "papers": 3
+  },
+  {
+   "a": "lqc5822",
+   "b": "yzz130",
+   "papers": 1
   },
   {
    "a": "lqc5822",
@@ -32931,6 +33291,11 @@
    "a": "luh378",
    "b": "wvh5223",
    "papers": 1
+  },
+  {
+   "a": "luh378",
+   "b": "xuh15",
+   "papers": 2
   },
   {
    "a": "luh378",
@@ -33138,6 +33503,16 @@
    "papers": 1
   },
   {
+   "a": "mbp6011",
+   "b": "mxs7381",
+   "papers": 4
+  },
+  {
+   "a": "mbp6011",
+   "b": "sjl6054",
+   "papers": 1
+  },
+  {
    "a": "mcb5351",
    "b": "mpb6420",
    "papers": 2
@@ -33320,7 +33695,7 @@
   {
    "a": "mjs436",
    "b": "ser163",
-   "papers": 2
+   "papers": 3
   },
   {
    "a": "mkg31",
@@ -33344,8 +33719,13 @@
   },
   {
    "a": "mpa13",
-   "b": "slc5822",
+   "b": "ser163",
    "papers": 1
+  },
+  {
+   "a": "mpa13",
+   "b": "slc5822",
+   "papers": 5
   },
   {
    "a": "mpa13",
@@ -33383,6 +33763,11 @@
    "papers": 1
   },
   {
+   "a": "msj5470",
+   "b": "xuh15",
+   "papers": 1
+  },
+  {
    "a": "mtk2",
    "b": "mzm616",
    "papers": 10
@@ -33415,7 +33800,7 @@
   {
    "a": "mus13",
    "b": "sms26",
-   "papers": 1
+   "papers": 2
   },
   {
    "a": "mus13",
@@ -33595,7 +33980,7 @@
   {
    "a": "mxf36",
    "b": "tap103",
-   "papers": 2
+   "papers": 3
   },
   {
    "a": "mxf36",
@@ -33696,6 +34081,21 @@
    "a": "mxs2589",
    "b": "pzm11",
    "papers": 1
+  },
+  {
+   "a": "mxs7381",
+   "b": "sfc5185",
+   "papers": 1
+  },
+  {
+   "a": "mxs7381",
+   "b": "shk10",
+   "papers": 1
+  },
+  {
+   "a": "mxs7381",
+   "b": "sjl6054",
+   "papers": 2
   },
   {
    "a": "mxw1118",
@@ -33845,7 +34245,7 @@
   {
    "a": "ncb5048",
    "b": "rls5008",
-   "papers": 11
+   "papers": 10
   },
   {
    "a": "ncb5048",
@@ -33874,6 +34274,11 @@
   },
   {
    "a": "nrw6",
+   "b": "slc5822",
+   "papers": 1
+  },
+  {
+   "a": "nrw6",
    "b": "wdb3",
    "papers": 13
   },
@@ -33881,6 +34286,11 @@
    "a": "nrw6",
    "b": "xzl123",
    "papers": 2
+  },
+  {
+   "a": "nrw6",
+   "b": "zxo100",
+   "papers": 1
   },
   {
    "a": "nuc88",
@@ -33975,6 +34385,16 @@
   {
    "a": "nxd338",
    "b": "szg212",
+   "papers": 1
+  },
+  {
+   "a": "nxd338",
+   "b": "xuh15",
+   "papers": 1
+  },
+  {
+   "a": "nxd338",
+   "b": "yan5018",
    "papers": 1
   },
   {
@@ -34178,6 +34598,11 @@
    "papers": 2
   },
   {
+   "a": "quw6",
+   "b": "yzz130",
+   "papers": 1
+  },
+  {
    "a": "qxc35",
    "b": "suz10",
    "papers": 1
@@ -34330,7 +34755,7 @@
   {
    "a": "rls5008",
    "b": "ser163",
-   "papers": 1
+   "papers": 2
   },
   {
    "a": "rls5008",
@@ -34425,7 +34850,7 @@
   {
    "a": "sbv1",
    "b": "ser163",
-   "papers": 2
+   "papers": 4
   },
   {
    "a": "sbv1",
@@ -34465,12 +34890,12 @@
   {
    "a": "ser163",
    "b": "sig123",
-   "papers": 1
+   "papers": 2
   },
   {
    "a": "ser163",
    "b": "slc5822",
-   "papers": 22
+   "papers": 41
   },
   {
    "a": "ser163",
@@ -34610,7 +35035,7 @@
   {
    "a": "sig123",
    "b": "slc5822",
-   "papers": 1
+   "papers": 2
   },
   {
    "a": "sig123",
@@ -34679,6 +35104,11 @@
   },
   {
    "a": "slc5822",
+   "b": "szg212",
+   "papers": 3
+  },
+  {
+   "a": "slc5822",
    "b": "szl12",
    "papers": 1
   },
@@ -34690,6 +35120,11 @@
   {
    "a": "slc5822",
    "b": "vvg104",
+   "papers": 2
+  },
+  {
+   "a": "slc5822",
+   "b": "zxo100",
    "papers": 1
   },
   {
@@ -34865,6 +35300,11 @@
   {
    "a": "szy196",
    "b": "yxw30",
+   "papers": 1
+  },
+  {
+   "a": "tap103",
+   "b": "tje1",
    "papers": 1
   },
   {
@@ -35051,6 +35491,16 @@
    "a": "xuh15",
    "b": "xxl213",
    "papers": 2
+  },
+  {
+   "a": "xuh15",
+   "b": "yan5018",
+   "papers": 1
+  },
+  {
+   "a": "xuh15",
+   "b": "yzz130",
+   "papers": 1
   },
   {
    "a": "xul34",
