@@ -13,8 +13,7 @@
   "issue": "no research areas, no publications, no unique OpenAlex match",
   "candidates": [
    "https://openalex.org/A5114091106",
-   "https://openalex.org/A5114102303",
-   "https://openalex.org/A5149605207"
+   "https://openalex.org/A5114102303"
   ]
  },
  {
@@ -349,19 +348,15 @@
   "uid": "vxg8",
   "name": "Venkatraman Gopalan",
   "department": "College of Earth and Mineral Sciences",
-  "issue": "no research areas, no publications, no unique OpenAlex match",
-  "candidates": [
-   "https://openalex.org/A5017532577",
-   "https://openalex.org/A5137019446",
-   "https://openalex.org/A5123894479"
-  ]
+  "issue": "research filled from OpenAlex by name; check it is the right person",
+  "openalex": "https://openalex.org/A5017532577"
  },
  {
   "uid": "rxg31",
   "name": "Robert Gray",
   "department": "Larson Transportation Institute",
-  "issue": "no research areas, no publications, no unique OpenAlex match",
-  "candidates": []
+  "issue": "research filled from OpenAlex by name; check it is the right person",
+  "openalex": "https://openalex.org/A5017096636"
  },
  {
   "uid": "zrg102",
@@ -377,8 +372,7 @@
   "issue": "no research areas, no publications, no unique OpenAlex match",
   "candidates": [
    "https://openalex.org/A5027984781",
-   "https://openalex.org/A5133576902",
-   "https://openalex.org/A5132811903"
+   "https://openalex.org/A5133576902"
   ]
  },
  {
@@ -415,8 +409,9 @@
   "department": "Applied Research Laboratory",
   "issue": "no research areas, no publications, no unique OpenAlex match",
   "candidates": [
-   "https://openalex.org/A5058649978",
-   "https://openalex.org/A5136548168"
+   "https://openalex.org/A5136548168",
+   "https://openalex.org/A5102111400",
+   "https://openalex.org/A5058649978"
   ]
  },
  {
@@ -427,8 +422,8 @@
   "candidates": [
    "https://openalex.org/A5002966797",
    "https://openalex.org/A5123084640",
-   "https://openalex.org/A5109302715",
    "https://openalex.org/A5126099574",
+   "https://openalex.org/A5109302715",
    "https://openalex.org/A5125497897"
   ]
  },
@@ -447,7 +442,7 @@
   "candidates": [
    "https://openalex.org/A5004737962",
    "https://openalex.org/A5000626014",
-   "https://openalex.org/A5152956141"
+   "https://openalex.org/A5163599845"
   ]
  },
  {
@@ -552,11 +547,8 @@
   "uid": "cmd8",
   "name": "Christine Keating",
   "department": "Eberly College of Science",
-  "issue": "no research areas, no publications, no unique OpenAlex match",
-  "candidates": [
-   "https://openalex.org/A5064831960",
-   "https://openalex.org/A5109534403"
-  ]
+  "issue": "research filled from OpenAlex by name; check it is the right person",
+  "openalex": "https://openalex.org/A5064831960"
  },
  {
   "uid": "huk29",
@@ -637,8 +629,8 @@
   "uid": "jpl7346",
   "name": "Jiachang Liu",
   "department": "School of Electrical Engineering and Computer Science",
-  "issue": "no research areas, no publications, no unique OpenAlex match",
-  "candidates": []
+  "issue": "research filled from OpenAlex by name; check it is the right person",
+  "openalex": "https://openalex.org/A5159108081"
  },
  {
   "uid": "jxl79",
@@ -736,6 +728,7 @@
   "candidates": [
    "https://openalex.org/A5006496881",
    "https://openalex.org/A5049798071",
+   "https://openalex.org/A5126736832",
    "https://openalex.org/A5137064562"
   ]
  },
@@ -818,8 +811,11 @@
   "uid": "avp11",
   "name": "Alexej Pogrebnyakov",
   "department": "School of Electrical Engineering and Computer Science",
-  "issue": "research filled from OpenAlex by name; check it is the right person",
-  "openalex": "https://openalex.org/A5008665214"
+  "issue": "no research areas, no publications, no unique OpenAlex match",
+  "candidates": [
+   "https://openalex.org/A5006914991",
+   "https://openalex.org/A5008665214"
+  ]
  },
  {
   "uid": "nzp5479",
@@ -888,7 +884,6 @@
   "issue": "no research areas, no publications, no unique OpenAlex match",
   "candidates": [
    "https://openalex.org/A5089837205",
-   "https://openalex.org/A5023802568",
    "https://openalex.org/A5052052867"
   ]
  },
@@ -899,10 +894,10 @@
   "issue": "no research areas, no publications, no unique OpenAlex match",
   "candidates": [
    "https://openalex.org/A5084800356",
+   "https://openalex.org/A5012286030",
+   "https://openalex.org/A5163219464",
    "https://openalex.org/A5126584848",
-   "https://openalex.org/A5069161174",
-   "https://openalex.org/A5126362769",
-   "https://openalex.org/A5012286030"
+   "https://openalex.org/A5069161174"
   ]
  },
  {
@@ -930,8 +925,8 @@
   "uid": "jmr8986",
   "name": "Jongha Ryu",
   "department": "School of Electrical Engineering and Computer Science",
-  "issue": "no research areas, no publications, no unique OpenAlex match",
-  "candidates": []
+  "issue": "research filled from OpenAlex by name; check it is the right person",
+  "openalex": "https://openalex.org/A5066133957"
  },
  {
   "uid": "jms5532",
@@ -1099,11 +1094,8 @@
   "uid": "mdw18",
   "name": "Mort Webster",
   "department": "College of Earth and Mineral Sciences",
-  "issue": "no research areas, no publications, no unique OpenAlex match",
-  "candidates": [
-   "https://openalex.org/A5054436824",
-   "https://openalex.org/A5161385814"
-  ]
+  "issue": "research filled from OpenAlex by name; check it is the right person",
+  "openalex": "https://openalex.org/A5054436824"
  },
  {
   "uid": "axw274",
@@ -1170,8 +1162,12 @@
   "uid": "jkz5660",
   "name": "Jie Zhang",
   "department": "School of Electrical Engineering and Computer Science",
-  "issue": "research filled from OpenAlex by name; check it is the right person",
-  "openalex": "https://openalex.org/A5046089231"
+  "issue": "no research areas, no publications, no unique OpenAlex match",
+  "candidates": [
+   "https://openalex.org/A5010292967",
+   "https://openalex.org/A5010878388",
+   "https://openalex.org/A5046089231"
+  ]
  },
  {
   "uid": "yzz130",

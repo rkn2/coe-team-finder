@@ -1,5 +1,5 @@
 {
- "built": "2026-11-30",
+ "built": "2026-12-02",
  "source": "Penn State College of Engineering Faculty & Staff Directory profiles, Libraries Researcher Metadata Database publications, with OpenAlex for gaps",
  "count": 586,
  "people": [
@@ -358,6 +358,14 @@
    "recent_papers": [
     {
      "year": 2026,
+     "title": "Nonsteady basal hydrology inferred from seismicity near the grounding line of Rutford Ice Stream"
+    },
+    {
+     "year": 2026,
+     "title": "Spatial Variation in Effective Pressure Beneath Thwaites Glacier, West Antarctica, Inferred From Seismic Data"
+    },
+    {
+     "year": 2026,
      "title": "Imaging the Ross Ice Streams of West Antarctica using active source seismology"
     },
     {
@@ -367,14 +375,6 @@
     {
      "year": 2026,
      "title": "Imaging the Ross Ice Streams of West Antarctica using active source seismology"
-    },
-    {
-     "year": 2026,
-     "title": "Distinct Groundwater Regimes in West Antarctic Sedimentary Basins Inferred From Magnetotelluric Imaging"
-    },
-    {
-     "year": 2026,
-     "title": "Magnetotelluric survey from Thwaites Glacier, December 2023 to January 2024"
     }
    ],
    "research_source": "openalex (name match, unchecked)",
@@ -1164,7 +1164,7 @@
    "openalex": "https://openalex.org/A5038502831",
    "topics": [
     "Agriculture and Farm Safety",
-    "Agricultural economics and policies",
+    "Farm Economics and Agricultural Markets",
     "Organic Food and Agriculture",
     "Urban Agriculture and Sustainability",
     "Food Security and Health in Diverse Populations"
@@ -1207,8 +1207,8 @@
     "Additive Manufacturing Materials and Processes",
     "High Temperature Alloys and Creep",
     "Microstructure and Mechanical Properties of Steels",
-    "Microstructure and mechanical properties",
-    "Cellular and Composite Structures"
+    "Cellular and Composite Structures",
+    "Microstructure and mechanical properties"
    ],
    "coauthors": [
     "bdv5051",
@@ -2821,7 +2821,7 @@
     "Polysaccharides Composition and Applications",
     "Nanocomposite Films for Food Packaging",
     "Polysaccharides and Plant Cell Walls",
-    "biodegradable polymer synthesis and properties"
+    "Photonic and Optical Devices"
    ],
    "coauthors": [
     "axb20",
@@ -3890,7 +3890,7 @@
     "Aerospace and Aviation Technology",
     "Advanced Aircraft Design and Technologies",
     "Computational Fluid Dynamics and Aerodynamics",
-    "Fluid dynamics and aerodynamics studies",
+    "Fluid Mechanics Fundamentals and Applications",
     "Aeroelasticity and Vibration Control"
    ],
    "coauthors": [
@@ -4263,10 +4263,10 @@
    "openalex": "https://openalex.org/A5017308175",
    "topics": [
     "Material Dynamics and Properties",
-    "Advanced Battery Materials and Technologies",
-    "Polymer crystallization and properties",
+    "Solid Electrolytes, Lithium-Metal and Lithium-Sulfur Batteries",
     "Vibration Control and Rheological Fluids",
-    "Epoxy Resin Curing Processes"
+    "Epoxy Resin Curing Processes",
+    "Membrane Separation and Gas Transport"
    ],
    "coauthors": []
   },
@@ -4990,14 +4990,32 @@
     {
      "year": 2026,
      "title": "Bioactive macromolecules in LAB-fermented cereals: Mechanisms of formation, functional properties, and health benefits"
+    },
+    {
+     "year": 2020,
+     "title": "Food Safety Engineering"
+    },
+    {
+     "year": 2017,
+     "title": "Food Biosynthesis"
+    },
+    {
+     "year": 2017,
+     "title": "Gıda Bileşenleri ve Katkı Maddelerinin Mikrobiyal Üretimi"
+    },
+    {
+     "year": 2015,
+     "title": "Endüstriyel Mikrobiyolojiye Giriş"
     }
    ],
    "research_source": "openalex (name match, unchecked)",
    "openalex": "https://openalex.org/A5159679575",
    "topics": [
     "Probiotics and Fermented Foods",
-    "Protein Hydrolysis and Bioactive Peptides",
-    "Food Nutrient Composition and Product Development"
+    "Enzyme Production and Characterization",
+    "Microbial Metabolic Engineering and Bioproduction",
+    "Food Nutrient Composition and Product Development",
+    "Bacterial Genetics and Biotechnology"
    ],
    "coauthors": [
     "jmr41"
@@ -5191,6 +5209,14 @@
    "recent_papers": [
     {
      "year": 2026,
+     "title": "MuscleKG: An Integrative Knowledge Graph Framework for Muscle Biology"
+    },
+    {
+     "year": 2026,
+     "title": "MuscleKG: An Integrative Knowledge Graph Framework for Muscle Biology"
+    },
+    {
+     "year": 2026,
      "title": "Elucidating the Sodium Channel-Targeting Anti-Seizure Medication Interactome: A Drug-Target Pathway Analysis"
     },
     {
@@ -5200,14 +5226,6 @@
     {
      "year": 2026,
      "title": "From data to wisdom: A new era of scientific inquiry"
-    },
-    {
-     "year": 2026,
-     "title": "KinomeX: A Source-Linked, Evidence-Traceable Atlas of the Human Kinome"
-    },
-    {
-     "year": 2026,
-     "title": "ERIS2: A deep-learning platform for predicting mutation-induced protein stability changes"
     }
    ],
    "research_source": "openalex (name match, unchecked)",
@@ -7211,8 +7229,37 @@
    "email": "vxg8@psu.edu",
    "areas": [],
    "website": "",
-   "recent_papers": [],
-   "research_source": "",
+   "recent_papers": [
+    {
+     "year": 2026,
+     "title": "Emergent Higher-Order Optical Nonlinearity in Self-Assembled Polar Supertextures"
+    },
+    {
+     "year": 2026,
+     "title": "Evaluating the structural basis for polar altermagnet candidate Ca 3 (Ru,Ti) 2 O 7"
+    },
+    {
+     "year": 2026,
+     "title": "Exceptional Electro‐Optic Coefficient Unlocked via Polarization Swaying in KNbO 3 Thin Films"
+    },
+    {
+     "year": 2026,
+     "title": "Defect control via Cu enrichment enhances multifunctional properties in the polar semiconductor Cu 1 + x Mn 1 − y SiTe 3"
+    },
+    {
+     "year": 2026,
+     "title": "Epitaxially Integrated Electro‐Optic KNbO 3 Thin Films on Silicon"
+    }
+   ],
+   "research_source": "openalex (name match, unchecked)",
+   "openalex": "https://openalex.org/A5017532577",
+   "topics": [
+    "Ferroelectric and Piezoelectric Materials",
+    "Multiferroics and related materials",
+    "Photorefractive and Nonlinear Optics",
+    "Electronic and Structural Properties of Oxides",
+    "Ferroelectric and Negative Capacitance Devices"
+   ],
    "coauthors": [
     "avp11",
     "axb20",
@@ -7459,8 +7506,37 @@
    "email": "rxg11@psu.edu",
    "areas": [],
    "website": "",
-   "recent_papers": [],
-   "research_source": "",
+   "recent_papers": [
+    {
+     "year": 2005,
+     "title": "Terrain database integrity monitoring for synthetic vision systems"
+    },
+    {
+     "year": 2002,
+     "title": "An integrated GPS/INS/baro and radar altimeter system for aircraft precision approach landings"
+    },
+    {
+     "year": 2002,
+     "title": "A terrain database integrity monitor for synthetic vision systems"
+    },
+    {
+     "year": 2001,
+     "title": "Flight test results of a synthetic-vision elevation database integrity monitor"
+    },
+    {
+     "year": 1999,
+     "title": "In-flight detection of errors for enhanced aircraft flight safety and vertical accuracy improvement using digital terrain elevation data with an inertial navigation system, global positioning system and radar altimeter"
+    }
+   ],
+   "research_source": "openalex (name match, unchecked)",
+   "openalex": "https://openalex.org/A5017096636",
+   "topics": [
+    "Inertial Sensor and Navigation",
+    "Aerospace Engineering and Control Systems",
+    "Air Traffic Management and Optimization",
+    "GNSS positioning and interference",
+    "Geophysics and Sensor Technology"
+   ],
    "coauthors": []
   },
   {
@@ -7733,8 +7809,8 @@
     "Ultrasonics and Acoustic Wave Propagation",
     "Non-Destructive Testing Techniques",
     "Carbon Nanotubes in Composites",
-    "Photopolymerization techniques and applications",
-    "Structural Health Monitoring Techniques"
+    "Flow Measurement and Analysis",
+    "Photopolymerization techniques and applications"
    ],
    "coauthors": []
   },
@@ -8313,7 +8389,7 @@
     "Ultrasonics and Acoustic Wave Propagation",
     "Metamaterials and Metasurfaces Applications",
     "Gas Dynamics and Kinetic Theory",
-    "Cellular and Composite Structures"
+    "Computational Fluid Dynamics and Aerodynamics"
    ],
    "coauthors": []
   },
@@ -9360,6 +9436,10 @@
    "recent_papers": [
     {
      "year": 2026,
+     "title": "Interpretable machine learning and validation of algal biomass for hexavalent chromium adsorption"
+    },
+    {
+     "year": 2026,
      "title": "Enhancing Hyaluronic Acid Production: Statistical Approaches to Sustainable Optimization of Fermentation Media Components"
     },
     {
@@ -9373,10 +9453,6 @@
     {
      "year": 2026,
      "title": "Bioplastics from renewable waste: Safe and edible wrapping materials for farm animal feeds"
-    },
-    {
-     "year": 2025,
-     "title": "Hydrothermal Conversion of Forest-Based Biomass to Hydrogen"
     }
    ],
    "research_source": "openalex (name match, unchecked)",
@@ -9571,7 +9647,7 @@
     },
     {
      "year": 2026,
-     "title": "Anchoring the 3Cs : A scoping literature review of curiosity, creating value, and connections in entrepreneurial mindset development"
+     "title": "Anchoring the 3Cs: A scoping literature review of curiosity, creating value, and connections in entrepreneurial mindset development"
     },
     {
      "year": 2025,
@@ -9589,7 +9665,7 @@
     "Engineering Education and Curriculum Development",
     "Entrepreneurship Studies and Influences",
     "Educational Technology and Assessment",
-    "Career Development and Diversity"
+    "Biomedical and Engineering Education"
    ],
    "coauthors": []
   },
@@ -9766,7 +9842,7 @@
    "topics": [
     "Indoor and Outdoor Localization Technologies",
     "Direction-of-Arrival Estimation Techniques",
-    "Advanced Wireless Communication Techniques",
+    "MIMO-OFDM Transmission and Space-Time Coding",
     "Fluid Dynamics and Turbulent Flows",
     "Reproductive Health and Contraception"
    ],
@@ -10413,8 +10489,37 @@
    "email": "cmd8@psu.edu",
    "areas": [],
    "website": "",
-   "recent_papers": [],
-   "research_source": "",
+   "recent_papers": [
+    {
+     "year": 2026,
+     "title": "Polyelectrolyte Solutes, Gels, and Coacervates Differentially Impact Proto-Metabolic Ni-Catalyzed Bicarbonate Reduction."
+    },
+    {
+     "year": 2026,
+     "title": "Coacervates protect RNA against hydrolysis under wet-dry cycling conditions"
+    },
+    {
+     "year": 2026,
+     "title": "Dynamic and Catalytic Multiphase Coacervates"
+    },
+    {
+     "year": 2026,
+     "title": "Increasing the Compositional Heterogeneity of Single-Chain Amphiphile Membranes Supported by Coacervate Cores Alters Stability and Properties of the Hybrid Protocells"
+    },
+    {
+     "year": 2026,
+     "title": "Taming Randomness in Random Lasers: Programmable Disorder for Active Control of Random Lasing via Electric-Field-Directed Assembly of Nanowires"
+    }
+   ],
+   "research_source": "openalex (name match, unchecked)",
+   "openalex": "https://openalex.org/A5064831960",
+   "topics": [
+    "Gold and Silver Nanoparticles Synthesis and Applications",
+    "Advanced biosensing and bioanalysis techniques",
+    "RNA and protein synthesis mechanisms",
+    "Origins and Evolution of Life",
+    "Chemical and Physical Properties in Aqueous Solutions"
+   ],
    "coauthors": [
     "dhw",
     "kaf2",
@@ -10715,7 +10820,7 @@
     "Metallurgical Processes and Thermodynamics",
     "Thermodynamic and Structural Properties of Metals and Alloys",
     "Extraction and Separation Processes",
-    "Advanced Battery Materials and Technologies"
+    "Solid Electrolytes, Lithium-Metal and Lithium-Sulfur Batteries"
    ],
    "coauthors": [
     "dfw5430",
@@ -11709,7 +11814,7 @@
     },
     {
      "year": 2026,
-     "title": "Information transfer by a surface plasmon-polariton wave across a distributed Bragg reflector"
+     "title": "Bianisotropic homogenized composite materials arising from ellipsoidal constituent particles with statistical distributions of orientations, shapes, and sizes"
     },
     {
      "year": 2026,
@@ -11717,7 +11822,7 @@
     },
     {
      "year": 2026,
-     "title": "Bianisotropic homogenized composite materials arising from ellipsoidal constituent particles with statistical distributions of orientations, shapes, and sizes"
+     "title": "Information transfer by a surface plasmon-polariton wave across a distributed Bragg reflector"
     }
    ],
    "research_source": "profile + rmd",
@@ -13002,8 +13107,19 @@
    "email": "jpl7346@psu.edu",
    "areas": [],
    "website": "",
-   "recent_papers": [],
-   "research_source": "",
+   "recent_papers": [
+    {
+     "year": 2026,
+     "title": "First-Order Primal-Dual Repairs for Scalable Branch and Bound"
+    }
+   ],
+   "research_source": "openalex (name match, unchecked)",
+   "openalex": "https://openalex.org/A5159108081",
+   "topics": [
+    "Complexity and Algorithms in Graphs",
+    "Advanced Optimization Algorithms Research",
+    "Stochastic Gradient Optimization Techniques"
+   ],
    "coauthors": []
   },
   {
@@ -15649,6 +15765,10 @@
    "recent_papers": [
     {
      "year": 2026,
+     "title": "Surface preparation and its impact on contacts to Al-rich AlGaN"
+    },
+    {
+     "year": 2026,
      "title": "Tantalum Silicide Diffusion Barrier for Gold-Free Ohmic Contacts to AlGaN/GaN Heterostructures for Ultra-High Temperature Device Operation"
     },
     {
@@ -15662,10 +15782,6 @@
     {
      "year": 2026,
      "title": "GaN Digital IC Operating Up to 800 °C Temperature"
-    },
-    {
-     "year": 2026,
-     "title": "Surface Preparation and Its Impact on Contacts to AlN-rich AlGaN"
     }
    ],
    "research_source": "openalex (name match, unchecked)",
@@ -17915,37 +18031,8 @@
    "email": "avp11@psu.edu",
    "areas": [],
    "website": "",
-   "recent_papers": [
-    {
-     "year": 2023,
-     "title": "Growth of SrMoO3 thin films by suboxide molecular beam epitaxy"
-    },
-    {
-     "year": 2022,
-     "title": "Homogenization of Optical Field in Nanocrystal-Embedded Perovskite Composites"
-    },
-    {
-     "year": 2022,
-     "title": "Overcoming Shockley-Queisser limit using halide perovskite platform?"
-    },
-    {
-     "year": 2021,
-     "title": "Self-regulated growth of [111]-oriented perovskite oxide films using hybrid molecular beam epitaxy"
-    },
-    {
-     "year": 2021,
-     "title": "Homogenization of Optical Field in 'Plum Pudding'-Like Nanocrystal-Perovskite Composites"
-    }
-   ],
-   "research_source": "openalex (name match, unchecked)",
-   "openalex": "https://openalex.org/A5008665214",
-   "topics": [
-    "Phase-change materials and chalcogenides",
-    "Boron and Carbon Nanomaterials Research",
-    "Superconductivity in MgB2 and Alloys",
-    "Glass properties and applications",
-    "Laser Material Processing Techniques"
-   ],
+   "recent_papers": [],
+   "research_source": "",
    "coauthors": [
     "dhw",
     "jmr31",
@@ -18080,15 +18167,15 @@
     },
     {
      "year": 2026,
+     "title": "Investigation of the geospatial and socioeconomic factors that influence PFAS occurrence in private wells"
+    },
+    {
+     "year": 2026,
      "title": "Neonicotinoid and s‐triazine pesticide transport dynamics in a small karst agricultural watershed"
     },
     {
      "year": 2026,
      "title": "Assessing Active and Passive Sampling Techniques for Contaminants of Emerging Concern in a Nested Agricultural Watershed"
-    },
-    {
-     "year": 2025,
-     "title": "Wastewater surveillance of SARS-CoV-2 and influenza in a dynamic university community: understanding how wastewater measurements correspond to reported cases"
     }
    ],
    "research_source": "openalex (name match, unchecked)",
@@ -18098,7 +18185,7 @@
     "Soil and Water Nutrient Dynamics",
     "Pesticide and Herbicide Environmental Studies",
     "Hydrology and Watershed Management Studies",
-    "Soil erosion and sediment transport"
+    "Per- and polyfluoroalkyl substances research"
    ],
    "coauthors": [
     "aim127",
@@ -18797,8 +18884,20 @@
    "website": "https://sites.psu.edu/ranjbari/",
    "recent_papers": [
     {
+     "year": 2027,
+     "title": "Would Delivering to Parcels Lockers Change the Demographic Distribution of Emission Exposure?"
+    },
+    {
+     "year": 2027,
+     "title": "Do Fare-Free Transit Policies Enhance Accessibility for the Most Vulnerable?"
+    },
+    {
+     "year": 2027,
+     "title": "Processing and Classifying Clean Transportation Policies at Scale with Large Language Models"
+    },
+    {
      "year": 2026,
-     "title": "Elucidating the impacts of zero-fare policy on security incident frequency in transit systems"
+     "title": "Fare Sensitivity at Point Zero: How Fare-Free Transit Riders React to Fare Reinstatement and Service Change"
     },
     {
      "year": 2026,
@@ -18806,19 +18905,7 @@
     },
     {
      "year": 2026,
-     "title": "Simulating the Environmental Impact of Parcel Locker Networks in Urban Last-Mile Delivery"
-    },
-    {
-     "year": 2026,
-     "title": "Assessing ridership impacts of fare-free transit policies through agency- and neighborhood-level models"
-    },
-    {
-     "year": 2026,
-     "title": "Would Removing Fares Impact Security Incidents in Transit Systems? Evidence from the U.S. Bus Agencies"
-    },
-    {
-     "year": 2026,
-     "title": "Detecting Bot-Generated Responses in Online Surveys Using Machine Learning Methods"
+     "title": "Elucidating the impacts of zero-fare policy on security incident frequency in transit systems"
     }
    ],
    "research_source": "profile + rmd",
@@ -19602,8 +19689,37 @@
    "email": "jmr8986@psu.edu",
    "areas": [],
    "website": "",
-   "recent_papers": [],
-   "research_source": "",
+   "recent_papers": [
+    {
+     "year": 2026,
+     "title": "Variational Monte Carlo for Quantum Excited States via Nested Low-Rank Approximation"
+    },
+    {
+     "year": 2026,
+     "title": "When Softmax Fails at the Top: Extreme Value Corrections for InfoNCE"
+    },
+    {
+     "year": 2026,
+     "title": "Decocted Experience Improves Test-Time Inference in LLM Agents"
+    },
+    {
+     "year": 2025,
+     "title": "A Unified View on Learning Unnormalized Distributions via Noise-Contrastive Estimation"
+    },
+    {
+     "year": 2025,
+     "title": "Score-of-Mixture Training: Training One-Step Generative Models Made Simple via Score Estimation of Mixture Distributions"
+    }
+   ],
+   "research_source": "openalex (name match, unchecked)",
+   "openalex": "https://openalex.org/A5066133957",
+   "topics": [
+    "Machine Learning and Algorithms",
+    "Advanced Bandit Algorithms Research",
+    "Topic Modeling",
+    "Advanced Chemical Physics Studies",
+    "Advanced Neural Network Applications"
+   ],
    "coauthors": [
     "gum53",
     "mxs7381",
@@ -20411,8 +20527,8 @@
     "High-Temperature Coating Behaviors",
     "Aluminum Alloy Microstructure Properties",
     "Additive Manufacturing Materials and Processes",
-    "Surface Treatment and Coatings",
-    "Magnesium Alloys: Properties and Applications"
+    "Hydrogen embrittlement and corrosion behaviors in metals",
+    "Surface Treatment and Coatings"
    ],
    "coauthors": [
     "dew125",
@@ -20596,8 +20712,8 @@
    "research_source": "openalex (name match, unchecked)",
    "openalex": "https://openalex.org/A5029869679",
    "topics": [
-    "Advancements in Battery Materials",
-    "Advanced Battery Materials and Technologies",
+    "Lithium- and Sodium-Ion Battery Electrodes",
+    "Solid Electrolytes, Lithium-Metal and Lithium-Sulfur Batteries",
     "Battery Modeling and Management",
     "Aqueous and Flow Batteries",
     "Extraction and Separation Processes"
@@ -21484,7 +21600,7 @@
     "Advanced Antenna and Metasurface Technologies",
     "Microwave Engineering and Waveguides",
     "Antenna Design and Optimization",
-    "Electromagnetic Scattering and Analysis"
+    "Full-Duplex Wireless Communications"
    ],
    "coauthors": [
     "dhw",
@@ -22601,15 +22717,15 @@
     },
     {
      "year": 2018,
+     "title": "A Fiscally Based Scale for Tropical Cyclone Storm Surge"
+    },
+    {
+     "year": 2018,
      "title": "Why hurricane forecasters can’t ‘politicize’ storm warnings even if they wanted to"
     },
     {
      "year": 2018,
      "title": "Mission Melting Arctic: The Effects of a Changing Climate on Maritime Security"
-    },
-    {
-     "year": 2017,
-     "title": "Why is climate change’s 2 degrees Celsius of warming limit so important?"
     }
    ],
    "research_source": "openalex (name match, unchecked)",
@@ -22734,6 +22850,14 @@
    "recent_papers": [
     {
      "year": 2026,
+     "title": "Low-barrier-height Hf$_\\text{1-x}$Zr$_\\text{x}$O$_2$ ferroelectric tunnel junctions with large ON-state currents"
+    },
+    {
+     "year": 2026,
+     "title": "Heterogeneous ferroelectricity and conductivity of oxidized BaTiO 3 crystals: Role of nanoscale phase segregation in the surface region"
+    },
+    {
+     "year": 2026,
      "title": "Samples and Characterizations for An Automated Magnetron Sputtering Chamber for Ferroelectric Thin Film Deposition"
     },
     {
@@ -22742,15 +22866,7 @@
     },
     {
      "year": 2026,
-     "title": "Heterogeneous ferroelectricity and conductivity of oxidized BaTiO 3 crystals: Role of nanoscale phase segregation in the surface region"
-    },
-    {
-     "year": 2026,
      "title": "Metal–Organic Chemical Vapor Deposition of MgGeN 2 –AlN Alloy Thin Films"
-    },
-    {
-     "year": 2026,
-     "title": "Ferroelectric Switching in ZnO/Zn1-xMgxO Heterostructures: Atomistic Insights into Interfacial Coupling and Layer Architecture"
     }
    ],
    "research_source": "openalex (name match, unchecked)",
@@ -22827,15 +22943,15 @@
     },
     {
      "year": 2026,
+     "title": "TVF 2026 - Public Good - Disaster Relief : Penn State UAS Research Lab and Autonomous Robotics Competition Club"
+    },
+    {
+     "year": 2026,
+     "title": "Multirotor noise control using synchrophasing under nonstationary conditions"
+    },
+    {
+     "year": 2026,
      "title": "Beating effects in multirotor electric aircraft noise"
-    },
-    {
-     "year": 2025,
-     "title": "Beats of rotor broadband noise modulation in unmanned aerial vehicles"
-    },
-    {
-     "year": 2025,
-     "title": "An Experimental Evaluation of an Electronic Rotor Phase Synchronization System for Multirotor Aircraft Noise Control"
     }
    ],
    "research_source": "openalex (name match, unchecked)",
@@ -22843,9 +22959,9 @@
    "topics": [
     "Aerodynamics and Acoustics in Jet Flows",
     "Vehicle Noise and Vibration Control",
-    "Robotic Mechanisms and Dynamics",
     "Aeroelasticity and Vibration Control",
-    "Dynamics and Control of Mechanical Systems"
+    "Aerospace and Aviation Technology",
+    "Robotic Mechanisms and Dynamics"
    ],
    "coauthors": [
     "bxm437",
@@ -23500,8 +23616,8 @@
     "Artificial Intelligence in Education",
     "Construction Project Management and Performance",
     "Artificial Intelligence in Healthcare and Education",
-    "Engineering Education and Curriculum Development",
-    "Civil and Structural Engineering Research"
+    "Engineering Education and Pedagogy",
+    "Engineering Education and Curriculum Development"
    ],
    "coauthors": []
   },
@@ -24490,8 +24606,37 @@
    "email": "mdw18@psu.edu",
    "areas": [],
    "website": "",
-   "recent_papers": [],
-   "research_source": "",
+   "recent_papers": [
+    {
+     "year": 2026,
+     "title": "Scarcity Pricing for State-of-Charge Management in Real-Time Markets Under Intra-Day Uncertainty"
+    },
+    {
+     "year": 2026,
+     "title": "From Exhaustive to Focused: Clustering-Based Scenario Reduction for Capacity Expansion Studies"
+    },
+    {
+     "year": 2026,
+     "title": "Climate change-induced stressors and power system resiliency"
+    },
+    {
+     "year": 2025,
+     "title": "Energy Storage State-of-Charge Management in Real-Time Markets"
+    },
+    {
+     "year": 2024,
+     "title": "A stochastic optimization framework to planing for geographically correlated failures in coupled natural gas and electric power systems"
+    }
+   ],
+   "research_source": "openalex (name match, unchecked)",
+   "openalex": "https://openalex.org/A5054436824",
+   "topics": [
+    "Climate Change Policy and Economics",
+    "Climate Change and Geoengineering",
+    "Electric Power System Optimization",
+    "Climate variability and models",
+    "Integrated Energy Systems Optimization"
+   ],
    "coauthors": []
   },
   {
@@ -25701,11 +25846,11 @@
     },
     {
      "year": 2026,
-     "title": "Turbulence characteristics of separated flows"
+     "title": "A direct numerical simulation investigation of the slingshot effect"
     },
     {
      "year": 2026,
-     "title": "A direct numerical simulation investigation of the slingshot effect"
+     "title": "Turbulence characteristics of separated flows"
     },
     {
      "year": 2026,
@@ -26393,19 +26538,8 @@
    "email": "jkz5660@psu.edu",
    "areas": [],
    "website": "https://sites.psu.edu/jiezhang/",
-   "recent_papers": [
-    {
-     "year": 2001,
-     "title": "Genetic factors in the etiology and potential management of inflammatory bowel disease"
-    }
-   ],
-   "research_source": "openalex (name match, unchecked)",
-   "openalex": "https://openalex.org/A5046089231",
-   "topics": [
-    "Inflammatory Bowel Disease",
-    "Genetic Associations and Epidemiology",
-    "Ocular Diseases and Behçet’s Syndrome"
-   ],
+   "recent_papers": [],
+   "research_source": "",
    "coauthors": [
     "cmk6284",
     "mtk2",
@@ -34245,7 +34379,7 @@
   {
    "a": "ncb5048",
    "b": "rls5008",
-   "papers": 10
+   "papers": 11
   },
   {
    "a": "ncb5048",
